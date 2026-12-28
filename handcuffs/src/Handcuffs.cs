@@ -23,6 +23,7 @@ public sealed partial class Handcuffs : ModSystem
     const string LoadKey = "gahandcuffs-carrying";
     enum State { Free, Surrendered, Bound, Shouldered, Loaded }
     static State Status(EntityPlayer player) => (State)(player?.WatchedAttributes.GetInt(StateKey) ?? 0);
+    static bool KnockedOut(EntityPlayer player) => (player?.WatchedAttributes.GetLong("gako-until") ?? 0) > 0;
     static bool Restricted(EntityPlayer player) => Status(player) != State.Free;
 
     public override void Start(ICoreAPI api)
@@ -128,8 +129,8 @@ public sealed partial class Handcuffs : ModSystem
                 Pose(player, "headscratch", false);
                 Pose(player, "cough", false);
             }
-            Pose(player, "gahandsup", state == State.Surrendered);
-            Pose(player, "gabound", state == State.Bound);
+            Pose(player, "gahandsup", state == State.Surrendered && !KnockedOut(player));
+            Pose(player, "gabound", state == State.Bound && !KnockedOut(player));
             Pose(player, "gashoulder", state == State.Shouldered);
             Pose(player, "gapillion", state == State.Loaded);
             Pose(player, "gabrace", player.WatchedAttributes.GetLong(LoadKey) != 0);

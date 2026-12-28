@@ -1,18 +1,20 @@
 # GawdAwful's Handcuffs
 
-A standalone multiplayer mod for Vintage Story 1.22.8. Install the same `gahandcuffs-0.1.5.zip` in the server's Mods folder and each player's Mods folder. Leave it zipped. The mod uses the game's rope, elk gear and passenger seat system. No separate library or new crafting recipe is required.
+A standalone multiplayer mod for Vintage Story 1.22.8. Install the same `gahandcuffs-0.1.6.zip` in the server's Mods folder and each player's Mods folder. Leave it zipped. The mod uses the game's rope, elk gear and passenger seat system. No separate library or new crafting recipe is required.
 
 ## Taking a captive
 
 | Default control | Action |
 | --- | --- |
 | **Ctrl+K** or `/surrender` | Raise your hands to allow someone to bind you. Repeat to lower them before you are tied. |
-| Right-click with rope | Bind a nearby player whose hands are raised. Uses one loose rope. |
+| Right-click with rope | Bind a nearby player whose hands are raised or who is unconscious with the KO mod. Uses one loose rope. |
 | Empty hand + right-click or **K** | Shoulder a bound player on foot. |
 | **K** while carrying | Aim at an equipped mount to transfer the captive to the rear seat. Aim at open ground to set the captive down, still tied. |
 | **K** after dismounting | Aim at the mount to lift the captive back onto your shoulders. |
 | **U** | Untie the person you are carrying, or aim at a bound player or their mount to untie them. The rope goes to whoever unties it, or drops if their inventory is full. |
 | **Ctrl+K** or `/struggle` while tied | Start working free. After 30 seconds you are released and the rope drops. Repeating the action does not restart the timer. |
+
+With GawdAwful's KO installed, reviving a bound player keeps the rope on. An unconscious player can start struggling once they wake up.
 
 The three keys are rebindable in Controls. Keep the active hotbar slot empty for **K** and **U**. Stay within 3.5 blocks with a clear view of the target.
 
@@ -35,7 +37,7 @@ On Windows, install PowerShell 7.4 or later, the .NET SDK 8 or later, and the .N
 
 The script reads the game libraries from `%APPDATA%\Vintagestory` by default. For another location, pass `-Game 'D:\Games\Vintagestory'`. The elk attachment uses the Harmony library bundled with Vintage Story 1.22.8.
 
-The build writes `dist\gahandcuffs-0.1.5.zip` with just the mod DLL, manifest and assets. Install the same ZIP on both sides of the connection.
+The build writes `dist\gahandcuffs-0.1.6.zip` with just the mod DLL, manifest and assets. Install the same ZIP on both sides of the connection.
 
 ## Multiplayer testing
 
@@ -43,7 +45,7 @@ The [handcuffs scenario](scenarios/handcuffs.json) uses a separate VS Lab checko
 
 ```powershell
 $lab = '..\VS-Lab'
-$mod = (Resolve-Path '.\dist\gahandcuffs-0.1.5.zip').Path
+$mod = (Resolve-Path '.\dist\gahandcuffs-0.1.6.zip').Path
 $scenario = (Resolve-Path '.\scenarios\handcuffs.json').Path
 & "$lab\Pair.ps1" test $scenario -Profile cuffs -Mod $mod -RequireMod gahandcuffs
 ```

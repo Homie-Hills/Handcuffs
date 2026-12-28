@@ -64,6 +64,7 @@ public sealed partial class Handcuffs
 
     TextCommandResult Surrender(EntityPlayer player)
     {
+        if (KnockedOut(player)) return TextCommandResult.Error("You are unconscious.");
         if (Status(player) >= State.Bound) return Struggle(player);
         if (Status(player) == State.Surrendered)
         {
@@ -78,6 +79,7 @@ public sealed partial class Handcuffs
 
     TextCommandResult Struggle(EntityPlayer player)
     {
+        if (KnockedOut(player)) return TextCommandResult.Error("You are unconscious.");
         if (!bindings.TryGetValue(player.EntityId, out var b)) return TextCommandResult.Error("You are not tied.");
         if (b.EscapeAt == 0)
         {
@@ -108,7 +110,7 @@ public sealed partial class Handcuffs
     void Interact(Entity target, IPlayer by, ItemSlot slot, Vec3d hit, int mode, ref EnumHandling handling)
     {
         var actor = by.Entity;
-        if (Restricted(actor))
+        if (Restricted(actor) || KnockedOut(actor))
         {
             handling = EnumHandling.PreventSubsequent;
             return;
@@ -125,9 +127,9 @@ public sealed partial class Handcuffs
         if (hand.Itemstack?.Collectible.Code.ToString() != "game:rope") return;
         handling = EnumHandling.PreventSubsequent;
         if (!Reach(actor, other)) return;
-        if (Status(other) != State.Surrendered || other.MountedOn != null || bindings.ContainsKey(other.EntityId))
+        if ((Status(other) != State.Surrendered && !KnockedOut(other)) || other.MountedOn != null || bindings.ContainsKey(other.EntityId))
         {
-            Tell(actor, "Only a player with raised hands can be bound.");
+            Tell(actor, "Only a player with raised hands or an unconscious player can be bound.");
             return;
         }
         if (hand.Itemstack.Attributes.GetInt("clothId") != 0)
@@ -147,7 +149,7 @@ public sealed partial class Handcuffs
     void HandleRequest(IServerPlayer sender, HandRequest request)
     {
         var actor = sender.Entity;
-        if (actor == null || !actor.Alive || Restricted(actor) || actor.MountedOn != null) return;
+        if (actor == null || !actor.Alive || Restricted(actor) || KnockedOut(actor) || actor.MountedOn != null) return;
         if (!sender.InventoryManager.ActiveHotbarSlot.Empty)
         {
             Tell(actor, "Empty your active hand first.");
@@ -268,6 +270,7 @@ public sealed partial class Handcuffs
     {
         foreach (var b in bindings.Values.ToArray())
         {
+            if (KnockedOut(b.Captive)) b.EscapeAt = 0;
             if (!b.Captive.Alive || (b.EscapeAt > 0 && Now >= b.EscapeAt)) { Release(b); continue; }
             if (b.Seat == null)
             {
