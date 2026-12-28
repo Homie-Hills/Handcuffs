@@ -1,5 +1,7 @@
 # GawdAwful's Handcuffs
 
+[Download on Vintage Story Mod DB](https://mods.vintagestory.at/gahandcuffs)
+
 A multiplayer roleplay mod for Vintage Story 1.22.8. Install the same `gahandcuffs-0.3.0.zip` in the server's Mods folder and each player's Mods folder. Leave it zipped.
 
 ## Taking a captive
