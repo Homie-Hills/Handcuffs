@@ -24,8 +24,12 @@ public sealed partial class Handcuffs
 
     public override void Dispose()
     {
+        bindingRing?.Dispose();
+        bindingRing = null;
         pillionRenderer?.UnpatchAll(pillionRenderer.Id);
         pillionRenderer = null;
+        damageHook?.UnpatchAll(damageHook.Id);
+        damageHook = null;
         base.Dispose();
     }
 

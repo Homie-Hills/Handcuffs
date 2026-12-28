@@ -1,0 +1,493 @@
+[
+  {
+    "op": "add",
+    "file": "game:entities/humanoid/player.json",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "gaprone",
+      "animation": "gaprone",
+      "blendMode": "Average",
+      "weight": 0.001,
+      "elementWeight": {
+        "root": 12000,
+        "LowerTorso": 12000,
+        "UpperTorso": 12000,
+        "Head": 12000,
+        "Neck": 12000,
+        "UpperFootR": 12000,
+        "UpperFootL": 12000,
+        "LowerFootR": 12000,
+        "LowerFootL": 12000,
+        "UpperArmR": 12000,
+        "UpperArmL": 12000,
+        "LowerArmR": 12000,
+        "LowerArmL": 12000
+      },
+      "easeInSpeed": 14,
+      "easeOutSpeed": 16
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "path": "/animations/-",
+    "value": {
+      "name": "gaprone",
+      "code": "gaprone",
+      "quantityframes": 20,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Repeat",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "root": {"rotationX":90,"rotationY":0,"rotationZ":90,"offsetX":0,"offsetY":-15,"offsetZ":-5.1},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":-3},
+            "UpperTorso": {"rotationX":0,"rotationY":0,"rotationZ":7},
+            "Head": {"rotationX":-3,"rotationY":12,"rotationZ":9},
+            "Neck": {"rotationX":0,"rotationY":0,"rotationZ":0},
+            "UpperFootR": {"rotationX":-11,"rotationY":0,"rotationZ":-3},
+            "UpperFootL": {"rotationX":12,"rotationY":0,"rotationZ":-3},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":-8},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":-8},
+            "UpperArmR": {"rotationX":-23,"rotationY":0,"rotationZ":-20},
+            "UpperArmL": {"rotationX":23,"rotationY":0,"rotationZ":-21},
+            "LowerArmR": {"rotationX":-7,"rotationY":-5,"rotationZ":-52},
+            "LowerArmL": {"rotationX":7,"rotationY":5,"rotationZ":-54}
+          }
+        }
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:entities/humanoid/player.json",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "gagroundstruggle",
+      "animation": "gagroundstruggle",
+      "blendMode": "Average",
+      "weight": 0.001,
+      "elementWeight": {
+        "root": 12000,
+        "LowerTorso": 12000,
+        "UpperTorso": 12000,
+        "Head": 12000,
+        "Neck": 12000,
+        "UpperFootR": 12000,
+        "UpperFootL": 12000,
+        "LowerFootR": 12000,
+        "LowerFootL": 12000,
+        "UpperArmR": 12000,
+        "UpperArmL": 12000,
+        "LowerArmR": 12000,
+        "LowerArmL": 12000
+      },
+      "easeInSpeed": 14,
+      "easeOutSpeed": 16
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "path": "/animations/-",
+    "value": {
+      "name": "gagroundstruggle",
+      "code": "gagroundstruggle",
+      "quantityframes": 36,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Repeat",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "root": {"rotationX":90,"rotationY":0,"rotationZ":90,"offsetX":0,"offsetY":-15,"offsetZ":-5.1},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":-3},
+            "UpperTorso": {"rotationX":0,"rotationY":0,"rotationZ":7},
+            "Head": {"rotationX":-3,"rotationY":12,"rotationZ":9},
+            "Neck": {"rotationX":0,"rotationY":0,"rotationZ":0},
+            "UpperFootR": {"rotationX":-11,"rotationY":0,"rotationZ":-3},
+            "UpperFootL": {"rotationX":12,"rotationY":0,"rotationZ":-3},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":-8},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":-8},
+            "UpperArmR": {"rotationX":-23,"rotationY":0,"rotationZ":-20},
+            "UpperArmL": {"rotationX":23,"rotationY":0,"rotationZ":-21},
+            "LowerArmR": {"rotationX":-7,"rotationY":-5,"rotationZ":-52},
+            "LowerArmL": {"rotationX":7,"rotationY":5,"rotationZ":-54}
+          }
+        },
+        {
+          "frame": 9,
+          "elements": {
+            "root": {"rotationX":94.95,"rotationY":-8.5,"rotationZ":91.56,"offsetX":0,"offsetY":-15,"offsetZ":-5.1},
+            "LowerTorso": {"rotationX":3.3,"rotationY":-7.65,"rotationZ":0.8999999999999999},
+            "UpperTorso": {"rotationX":11,"rotationY":-11.05,"rotationZ":20},
+            "Head": {"rotationX":1.9500000000000002,"rotationY":18.8,"rotationZ":19.4},
+            "Neck": {"rotationX":0,"rotationY":-6.800000000000001,"rotationZ":-3.9},
+            "UpperFootR": {"rotationX":-11,"rotationY":0,"rotationZ":-11.450000000000001},
+            "UpperFootL": {"rotationX":12,"rotationY":0,"rotationZ":-11.450000000000001},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":3.700000000000001},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":3.700000000000001},
+            "UpperArmR": {"rotationX":-23,"rotationY":0,"rotationZ":-13.4},
+            "UpperArmL": {"rotationX":23,"rotationY":0,"rotationZ":-29.8},
+            "LowerArmR": {"rotationX":-12.5,"rotationY":-5,"rotationZ":-46.15},
+            "LowerArmL": {"rotationX":12.5,"rotationY":5,"rotationZ":-48.15}
+          }
+        },
+        {
+          "frame": 18,
+          "elements": {
+            "root": {"rotationX":86.4,"rotationY":7,"rotationZ":88.92,"offsetX":0,"offsetY":-15,"offsetZ":-5.1},
+            "LowerTorso": {"rotationX":-2.4,"rotationY":6.3,"rotationZ":-5.699999999999999},
+            "UpperTorso": {"rotationX":-8,"rotationY":9.1,"rotationZ":-2},
+            "Head": {"rotationX":-6.6,"rotationY":6.3999999999999995,"rotationZ":1.7999999999999998},
+            "Neck": {"rotationX":0,"rotationY":5.6000000000000005,"rotationZ":2.6999999999999997},
+            "UpperFootR": {"rotationX":-11,"rotationY":0,"rotationZ":2.8500000000000005},
+            "UpperFootL": {"rotationX":12,"rotationY":0,"rotationZ":2.8500000000000005},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":-16.1},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":-16.1},
+            "UpperArmR": {"rotationX":-23,"rotationY":0,"rotationZ":-24.8},
+            "UpperArmL": {"rotationX":23,"rotationY":0,"rotationZ":-14.6},
+            "LowerArmR": {"rotationX":-3,"rotationY":-5,"rotationZ":-56.05},
+            "LowerArmL": {"rotationX":3,"rotationY":5,"rotationZ":-58.05}
+          }
+        },
+        {
+          "frame": 27,
+          "elements": {
+            "root": {"rotationX":92.25,"rotationY":-5,"rotationZ":90.84,"offsetX":0,"offsetY":-15,"offsetZ":-5.1},
+            "LowerTorso": {"rotationX":1.5,"rotationY":-4.5,"rotationZ":-0.8999999999999999},
+            "UpperTorso": {"rotationX":5,"rotationY":-6.5,"rotationZ":14},
+            "Head": {"rotationX":-0.75,"rotationY":16,"rotationZ":14.600000000000001},
+            "Neck": {"rotationX":0,"rotationY":-4,"rotationZ":-2.1},
+            "UpperFootR": {"rotationX":-11,"rotationY":0,"rotationZ":-7.55},
+            "UpperFootL": {"rotationX":12,"rotationY":0,"rotationZ":-7.55},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":-1.7000000000000002},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":-1.7000000000000002},
+            "UpperArmR": {"rotationX":-23,"rotationY":0,"rotationZ":-17},
+            "UpperArmL": {"rotationX":23,"rotationY":0,"rotationZ":-25},
+            "LowerArmR": {"rotationX":-9.5,"rotationY":-5,"rotationZ":-48.85},
+            "LowerArmL": {"rotationX":9.5,"rotationY":5,"rotationZ":-50.85}
+          }
+        }
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:entities/humanoid/player.json",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "gastandstruggle",
+      "animation": "gastandstruggle",
+      "blendMode": "Average",
+      "weight": 0.001,
+      "elementWeight": {
+        "LowerTorso": 12000,
+        "UpperTorso": 12000,
+        "Head": 12000,
+        "Neck": 12000,
+        "UpperArmR": 12000,
+        "UpperArmL": 12000,
+        "LowerArmR": 12000,
+        "LowerArmL": 12000
+      },
+      "easeInSpeed": 14,
+      "easeOutSpeed": 16
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "path": "/animations/-",
+    "value": {
+      "name": "gastandstruggle",
+      "code": "gastandstruggle",
+      "quantityframes": 36,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Repeat",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":0},
+            "UpperTorso": {"rotationX":0,"rotationY":0,"rotationZ":4},
+            "Head": {"rotationX":0,"rotationY":0,"rotationZ":0},
+            "Neck": {"rotationX":0,"rotationY":0,"rotationZ":0},
+            "UpperArmR": {"rotationX":-22,"rotationY":0,"rotationZ":-25},
+            "UpperArmL": {"rotationX":22,"rotationY":0,"rotationZ":-25},
+            "LowerArmR": {"rotationX":-8,"rotationY":-5,"rotationZ":-55},
+            "LowerArmL": {"rotationX":8,"rotationY":5,"rotationZ":-55}
+          }
+        },
+        {
+          "frame": 9,
+          "elements": {
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":0},
+            "UpperTorso": {"rotationX":11,"rotationY":-11.05,"rotationZ":17},
+            "Head": {"rotationX":4.95,"rotationY":6.800000000000001,"rotationZ":10.4},
+            "Neck": {"rotationX":0,"rotationY":-6.800000000000001,"rotationZ":-3.9},
+            "UpperArmR": {"rotationX":-22,"rotationY":0,"rotationZ":-18.4},
+            "UpperArmL": {"rotationX":22,"rotationY":0,"rotationZ":-33.8},
+            "LowerArmR": {"rotationX":-13.5,"rotationY":-5,"rotationZ":-49.15},
+            "LowerArmL": {"rotationX":13.5,"rotationY":5,"rotationZ":-49.15}
+          }
+        },
+        {
+          "frame": 18,
+          "elements": {
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":0},
+            "UpperTorso": {"rotationX":-8,"rotationY":9.1,"rotationZ":-5},
+            "Head": {"rotationX":-3.6,"rotationY":-5.6000000000000005,"rotationZ":-7.2},
+            "Neck": {"rotationX":0,"rotationY":5.6000000000000005,"rotationZ":2.6999999999999997},
+            "UpperArmR": {"rotationX":-22,"rotationY":0,"rotationZ":-29.8},
+            "UpperArmL": {"rotationX":22,"rotationY":0,"rotationZ":-18.6},
+            "LowerArmR": {"rotationX":-4,"rotationY":-5,"rotationZ":-59.05},
+            "LowerArmL": {"rotationX":4,"rotationY":5,"rotationZ":-59.05}
+          }
+        },
+        {
+          "frame": 27,
+          "elements": {
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":0},
+            "UpperTorso": {"rotationX":5,"rotationY":-6.5,"rotationZ":11},
+            "Head": {"rotationX":2.25,"rotationY":4,"rotationZ":5.6000000000000005},
+            "Neck": {"rotationX":0,"rotationY":-4,"rotationZ":-2.1},
+            "UpperArmR": {"rotationX":-22,"rotationY":0,"rotationZ":-22},
+            "UpperArmL": {"rotationX":22,"rotationY":0,"rotationZ":-29},
+            "LowerArmR": {"rotationX":-10.5,"rotationY":-5,"rotationZ":-51.85},
+            "LowerArmL": {"rotationX":10.5,"rotationY":5,"rotationZ":-51.85}
+          }
+        }
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:entities/humanoid/player.json",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "gashoulderstruggle",
+      "animation": "gashoulderstruggle",
+      "blendMode": "Average",
+      "weight": 0.001,
+      "elementWeight": {
+        "root": 12000,
+        "LowerTorso": 12000,
+        "UpperTorso": 12000,
+        "Neck": 12000,
+        "Head": 12000,
+        "UpperFootR": 12000,
+        "UpperFootL": 12000,
+        "LowerFootR": 12000,
+        "LowerFootL": 12000,
+        "UpperArmR": 12000,
+        "UpperArmL": 12000,
+        "LowerArmR": 12000,
+        "LowerArmL": 12000
+      },
+      "easeInSpeed": 14,
+      "easeOutSpeed": 16
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "path": "/animations/-",
+    "value": {
+      "name": "gashoulderstruggle",
+      "code": "gashoulderstruggle",
+      "quantityframes": 36,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Repeat",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "root": {"rotationX":0,"rotationY":180,"rotationZ":0},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":100},
+            "UpperTorso": {"rotationX":0,"rotationY":0,"rotationZ":45},
+            "Neck": {"rotationX":0,"rotationY":0,"rotationZ":4},
+            "Head": {"rotationX":6,"rotationY":-8,"rotationZ":-15},
+            "UpperFootR": {"rotationX":1,"rotationY":0,"rotationZ":-87},
+            "UpperFootL": {"rotationX":-1,"rotationY":0,"rotationZ":-80},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":14},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":10},
+            "UpperArmR": {"rotationX":-21,"rotationY":-5,"rotationZ":-129},
+            "UpperArmL": {"rotationX":21,"rotationY":5,"rotationZ":-124},
+            "LowerArmR": {"rotationX":-29,"rotationY":0,"rotationZ":-22},
+            "LowerArmL": {"rotationX":29,"rotationY":0,"rotationZ":-29}
+          }
+        },
+        {
+          "frame": 9,
+          "elements": {
+            "root": {"rotationX":0,"rotationY":180,"rotationZ":0},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":100},
+            "UpperTorso": {"rotationX":11,"rotationY":-11.05,"rotationZ":58},
+            "Neck": {"rotationX":0,"rotationY":-6.800000000000001,"rotationZ":0.10000000000000009},
+            "Head": {"rotationX":10.95,"rotationY":-1.1999999999999993,"rotationZ":-4.6},
+            "UpperFootR": {"rotationX":1,"rotationY":0,"rotationZ":-95.45},
+            "UpperFootL": {"rotationX":-1,"rotationY":0,"rotationZ":-88.45},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":25.700000000000003},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":21.700000000000003},
+            "UpperArmR": {"rotationX":-21,"rotationY":-5,"rotationZ":-122.4},
+            "UpperArmL": {"rotationX":21,"rotationY":5,"rotationZ":-132.8},
+            "LowerArmR": {"rotationX":-34.5,"rotationY":0,"rotationZ":-16.15},
+            "LowerArmL": {"rotationX":34.5,"rotationY":0,"rotationZ":-23.15}
+          }
+        },
+        {
+          "frame": 18,
+          "elements": {
+            "root": {"rotationX":0,"rotationY":180,"rotationZ":0},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":100},
+            "UpperTorso": {"rotationX":-8,"rotationY":9.1,"rotationZ":36},
+            "Neck": {"rotationX":0,"rotationY":5.6000000000000005,"rotationZ":6.699999999999999},
+            "Head": {"rotationX":2.4,"rotationY":-13.600000000000001,"rotationZ":-22.2},
+            "UpperFootR": {"rotationX":1,"rotationY":0,"rotationZ":-81.15},
+            "UpperFootL": {"rotationX":-1,"rotationY":0,"rotationZ":-74.15},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":5.9},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":1.9000000000000004},
+            "UpperArmR": {"rotationX":-21,"rotationY":-5,"rotationZ":-133.8},
+            "UpperArmL": {"rotationX":21,"rotationY":5,"rotationZ":-117.6},
+            "LowerArmR": {"rotationX":-25,"rotationY":0,"rotationZ":-26.05},
+            "LowerArmL": {"rotationX":25,"rotationY":0,"rotationZ":-33.05}
+          }
+        },
+        {
+          "frame": 27,
+          "elements": {
+            "root": {"rotationX":0,"rotationY":180,"rotationZ":0},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":100},
+            "UpperTorso": {"rotationX":5,"rotationY":-6.5,"rotationZ":52},
+            "Neck": {"rotationX":0,"rotationY":-4,"rotationZ":1.9},
+            "Head": {"rotationX":8.25,"rotationY":-4,"rotationZ":-9.399999999999999},
+            "UpperFootR": {"rotationX":1,"rotationY":0,"rotationZ":-91.55},
+            "UpperFootL": {"rotationX":-1,"rotationY":0,"rotationZ":-84.55},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":20.3},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":16.3},
+            "UpperArmR": {"rotationX":-21,"rotationY":-5,"rotationZ":-126},
+            "UpperArmL": {"rotationX":21,"rotationY":5,"rotationZ":-128},
+            "LowerArmR": {"rotationX":-31.5,"rotationY":0,"rotationZ":-18.85},
+            "LowerArmL": {"rotationX":31.5,"rotationY":0,"rotationZ":-25.85}
+          }
+        }
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:entities/humanoid/player.json",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "gapillionstruggle",
+      "animation": "gapillionstruggle",
+      "blendMode": "Average",
+      "weight": 0.001,
+      "elementWeight": {
+        "root": 12000,
+        "LowerTorso": 12000,
+        "UpperTorso": 12000,
+        "Neck": 12000,
+        "Head": 12000,
+        "UpperFootR": 12000,
+        "UpperFootL": 12000,
+        "LowerFootR": 12000,
+        "LowerFootL": 12000,
+        "UpperArmR": 12000,
+        "UpperArmL": 12000,
+        "LowerArmR": 12000,
+        "LowerArmL": 12000
+      },
+      "easeInSpeed": 14,
+      "easeOutSpeed": 16
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "path": "/animations/-",
+    "value": {
+      "name": "gapillionstruggle",
+      "code": "gapillionstruggle",
+      "quantityframes": 36,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Repeat",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "root": {"rotationX":0,"rotationY":90,"rotationZ":0,"offsetX":0,"offsetY":-2.2,"offsetZ":-2},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":95},
+            "UpperTorso": {"rotationX":0,"rotationY":0,"rotationZ":44},
+            "Neck": {"rotationX":0,"rotationY":0,"rotationZ":7},
+            "Head": {"rotationX":4,"rotationY":8,"rotationZ":-10},
+            "UpperFootR": {"rotationX":2,"rotationY":0,"rotationZ":-60},
+            "UpperFootL": {"rotationX":-2,"rotationY":0,"rotationZ":-64},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":12},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":12},
+            "UpperArmR": {"rotationX":-26,"rotationY":-4,"rotationZ":-99},
+            "UpperArmL": {"rotationX":26,"rotationY":4,"rotationZ":-102},
+            "LowerArmR": {"rotationX":-24,"rotationY":0,"rotationZ":-40},
+            "LowerArmL": {"rotationX":24,"rotationY":0,"rotationZ":-35}
+          }
+        },
+        {
+          "frame": 9,
+          "elements": {
+            "root": {"rotationX":0,"rotationY":90,"rotationZ":0,"offsetX":0,"offsetY":-2.2,"offsetZ":-2},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":95},
+            "UpperTorso": {"rotationX":11,"rotationY":-11.05,"rotationZ":57},
+            "Neck": {"rotationX":0,"rotationY":-6.800000000000001,"rotationZ":3.1},
+            "Head": {"rotationX":8.95,"rotationY":14.8,"rotationZ":0.40000000000000036},
+            "UpperFootR": {"rotationX":2,"rotationY":0,"rotationZ":-68.45},
+            "UpperFootL": {"rotationX":-2,"rotationY":0,"rotationZ":-72.45},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":23.700000000000003},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":23.700000000000003},
+            "UpperArmR": {"rotationX":-26,"rotationY":-4,"rotationZ":-92.4},
+            "UpperArmL": {"rotationX":26,"rotationY":4,"rotationZ":-110.8},
+            "LowerArmR": {"rotationX":-29.5,"rotationY":0,"rotationZ":-34.15},
+            "LowerArmL": {"rotationX":29.5,"rotationY":0,"rotationZ":-29.15}
+          }
+        },
+        {
+          "frame": 18,
+          "elements": {
+            "root": {"rotationX":0,"rotationY":90,"rotationZ":0,"offsetX":0,"offsetY":-2.2,"offsetZ":-2},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":95},
+            "UpperTorso": {"rotationX":-8,"rotationY":9.1,"rotationZ":35},
+            "Neck": {"rotationX":0,"rotationY":5.6000000000000005,"rotationZ":9.7},
+            "Head": {"rotationX":0.3999999999999999,"rotationY":2.3999999999999995,"rotationZ":-17.2},
+            "UpperFootR": {"rotationX":2,"rotationY":0,"rotationZ":-54.15},
+            "UpperFootL": {"rotationX":-2,"rotationY":0,"rotationZ":-58.15},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":3.9000000000000004},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":3.9000000000000004},
+            "UpperArmR": {"rotationX":-26,"rotationY":-4,"rotationZ":-103.8},
+            "UpperArmL": {"rotationX":26,"rotationY":4,"rotationZ":-95.6},
+            "LowerArmR": {"rotationX":-20,"rotationY":0,"rotationZ":-44.05},
+            "LowerArmL": {"rotationX":20,"rotationY":0,"rotationZ":-39.05}
+          }
+        },
+        {
+          "frame": 27,
+          "elements": {
+            "root": {"rotationX":0,"rotationY":90,"rotationZ":0,"offsetX":0,"offsetY":-2.2,"offsetZ":-2},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":95},
+            "UpperTorso": {"rotationX":5,"rotationY":-6.5,"rotationZ":51},
+            "Neck": {"rotationX":0,"rotationY":-4,"rotationZ":4.9},
+            "Head": {"rotationX":6.25,"rotationY":12,"rotationZ":-4.3999999999999995},
+            "UpperFootR": {"rotationX":2,"rotationY":0,"rotationZ":-64.55},
+            "UpperFootL": {"rotationX":-2,"rotationY":0,"rotationZ":-68.55},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":18.3},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":18.3},
+            "UpperArmR": {"rotationX":-26,"rotationY":-4,"rotationZ":-96},
+            "UpperArmL": {"rotationX":26,"rotationY":4,"rotationZ":-106},
+            "LowerArmR": {"rotationX":-26.5,"rotationY":0,"rotationZ":-36.85},
+            "LowerArmL": {"rotationX":26.5,"rotationY":0,"rotationZ":-31.85}
+          }
+        }
+      ]
+    }
+  }
+]

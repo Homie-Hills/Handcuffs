@@ -4,5 +4,11 @@
     "file": "game:entities/humanoid/player.json",
     "path": "/client/behaviors/-",
     "value": { "code": "gahandcuffspose" }
+  },
+  {
+    "op": "add",
+    "file": "game:entities/humanoid/player.json",
+    "path": "/server/behaviors/-",
+    "value": { "code": "gahandcuffspose" }
   }
 ]

@@ -4,7 +4,7 @@
   "name": "GawdAwful's Handcuffs",
   "description": "Surrender, bind with rope, shoulder a captive and transport them on a pillion.",
   "authors": ["GawdAwful"],
-  "version": "0.1.5",
+  "version": "0.3.0",
   "side": "Universal",
   "requiredOnClient": true,
   "requiredOnServer": true,
