@@ -1,0 +1,14 @@
+/.work/
+/dist/
+/.runs/
+*.user
+*.dll
+*.exe
+*.pdb
+*.zip
+*.log
+*.vcdbs*
+.env
+.env.*
+clientsettings.*
+serverconfig.json

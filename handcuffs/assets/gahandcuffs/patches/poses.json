@@ -1,0 +1,287 @@
+[
+  {
+    "op": "add",
+    "file": "game:entities/humanoid/player.json",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "gahandsup",
+      "animation": "gahandsup",
+      "blendMode": "Average",
+      "weight": 0.001,
+      "elementWeight": {
+        "UpperArmR": 100,
+        "UpperArmL": 100,
+        "LowerArmR": 100,
+        "LowerArmL": 100
+      },
+      "easeInSpeed": 9,
+      "easeOutSpeed": 12
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "path": "/animations/-",
+    "value": {
+      "name": "gahandsup",
+      "code": "gahandsup",
+      "quantityframes": 20,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Repeat",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "UpperArmR": {"rotationX":4,"rotationY":-34,"rotationZ":-135},
+            "UpperArmL": {"rotationX":-4,"rotationY":34,"rotationZ":-135},
+            "LowerArmR": {"rotationX":-5,"rotationY":0,"rotationZ":-31},
+            "LowerArmL": {"rotationX":5,"rotationY":0,"rotationZ":-31}
+          }
+        }
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:entities/humanoid/player.json",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "gabound",
+      "animation": "gabound",
+      "blendMode": "Average",
+      "weight": 0.001,
+      "elementWeight": {
+        "UpperArmR": 100,
+        "UpperArmL": 100,
+        "LowerArmR": 100,
+        "LowerArmL": 100
+      },
+      "easeInSpeed": 9,
+      "easeOutSpeed": 12
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "path": "/animations/-",
+    "value": {
+      "name": "gabound",
+      "code": "gabound",
+      "quantityframes": 20,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Repeat",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "UpperArmR": {"rotationX":-22,"rotationY":0,"rotationZ":-25},
+            "UpperArmL": {"rotationX":22,"rotationY":0,"rotationZ":-25},
+            "LowerArmR": {"rotationX":-8,"rotationY":-5,"rotationZ":-55},
+            "LowerArmL": {"rotationX":8,"rotationY":5,"rotationZ":-55}
+          }
+        }
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:entities/humanoid/player.json",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "gashoulder",
+      "animation": "gashoulder",
+      "blendMode": "Average",
+      "weight": 0.001,
+      "elementWeight": {
+        "root": 300,
+        "LowerTorso": 300,
+        "UpperTorso": 300,
+        "Neck": 300,
+        "Head": 300,
+        "UpperFootR": 300,
+        "UpperFootL": 300,
+        "LowerFootR": 300,
+        "LowerFootL": 300,
+        "UpperArmR": 300,
+        "UpperArmL": 300,
+        "LowerArmR": 300,
+        "LowerArmL": 300
+      },
+      "easeInSpeed": 14,
+      "easeOutSpeed": 16
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "path": "/animations/-",
+    "value": {
+      "name": "gashoulder",
+      "code": "gashoulder",
+      "quantityframes": 38,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Repeat",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "root": {"rotationX":0,"rotationY":180,"rotationZ":0},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":100},
+            "UpperTorso": {"rotationX":0,"rotationY":0,"rotationZ":45},
+            "Neck": {"rotationX":0,"rotationY":0,"rotationZ":4},
+            "Head": {"rotationX":6,"rotationY":-8,"rotationZ":-15},
+            "UpperFootR": {"rotationX":1,"rotationY":0,"rotationZ":-87},
+            "UpperFootL": {"rotationX":-1,"rotationY":0,"rotationZ":-80},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":14},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":10},
+            "UpperArmR": {"rotationX":-21,"rotationY":-5,"rotationZ":-129},
+            "UpperArmL": {"rotationX":21,"rotationY":5,"rotationZ":-124},
+            "LowerArmR": {"rotationX":-29,"rotationY":0,"rotationZ":-22},
+            "LowerArmL": {"rotationX":29,"rotationY":0,"rotationZ":-29}
+          }
+        },
+        {
+          "frame": 19,
+          "elements": {
+            "root": {"rotationX":0,"rotationY":180,"rotationZ":0},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":100},
+            "UpperTorso": {"rotationX":0,"rotationY":0,"rotationZ":48},
+            "Neck": {"rotationX":0,"rotationY":0,"rotationZ":4},
+            "Head": {"rotationX":6,"rotationY":-8,"rotationZ":-11},
+            "UpperFootR": {"rotationX":1,"rotationY":0,"rotationZ":-90},
+            "UpperFootL": {"rotationX":-1,"rotationY":0,"rotationZ":-83},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":19},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":15},
+            "UpperArmR": {"rotationX":-21,"rotationY":-5,"rotationZ":-133},
+            "UpperArmL": {"rotationX":21,"rotationY":5,"rotationZ":-128},
+            "LowerArmR": {"rotationX":-29,"rotationY":0,"rotationZ":-22},
+            "LowerArmL": {"rotationX":29,"rotationY":0,"rotationZ":-29}
+          }
+        }
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:entities/humanoid/player.json",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "gapillion",
+      "animation": "gapillion",
+      "blendMode": "Average",
+      "weight": 0.001,
+      "elementWeight": {
+        "root": 12000,
+        "LowerTorso": 12000,
+        "UpperTorso": 12000,
+        "Neck": 12000,
+        "Head": 12000,
+        "UpperFootR": 12000,
+        "UpperFootL": 12000,
+        "LowerFootR": 12000,
+        "LowerFootL": 12000,
+        "UpperArmR": 12000,
+        "UpperArmL": 12000,
+        "LowerArmR": 12000,
+        "LowerArmL": 12000
+      },
+      "easeInSpeed": 14,
+      "easeOutSpeed": 16
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "path": "/animations/-",
+    "value": {
+      "name": "gapillion",
+      "code": "gapillion",
+      "quantityframes": 38,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Repeat",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "root": {"rotationX":0,"rotationY":90,"rotationZ":0,"offsetX":0,"offsetY":-2.2,"offsetZ":-2},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":95},
+            "UpperTorso": {"rotationX":0,"rotationY":0,"rotationZ":44},
+            "Neck": {"rotationX":0,"rotationY":0,"rotationZ":7},
+            "Head": {"rotationX":4,"rotationY":8,"rotationZ":-10},
+            "UpperFootR": {"rotationX":2,"rotationY":0,"rotationZ":-60},
+            "UpperFootL": {"rotationX":-2,"rotationY":0,"rotationZ":-64},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":12},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":12},
+            "UpperArmR": {"rotationX":-26,"rotationY":-4,"rotationZ":-99},
+            "UpperArmL": {"rotationX":26,"rotationY":4,"rotationZ":-102},
+            "LowerArmR": {"rotationX":-24,"rotationY":0,"rotationZ":-40},
+            "LowerArmL": {"rotationX":24,"rotationY":0,"rotationZ":-35}
+          }
+        },
+        {
+          "frame": 19,
+          "elements": {
+            "root": {"rotationX":0,"rotationY":90,"rotationZ":0,"offsetX":0,"offsetY":-2.2,"offsetZ":-2},
+            "LowerTorso": {"rotationX":0,"rotationY":0,"rotationZ":95},
+            "UpperTorso": {"rotationX":0,"rotationY":0,"rotationZ":47},
+            "Neck": {"rotationX":0,"rotationY":0,"rotationZ":7},
+            "Head": {"rotationX":4,"rotationY":8,"rotationZ":-6},
+            "UpperFootR": {"rotationX":2,"rotationY":0,"rotationZ":-63},
+            "UpperFootL": {"rotationX":-2,"rotationY":0,"rotationZ":-67},
+            "LowerFootR": {"rotationX":0,"rotationY":0,"rotationZ":16},
+            "LowerFootL": {"rotationX":0,"rotationY":0,"rotationZ":16},
+            "UpperArmR": {"rotationX":-26,"rotationY":-4,"rotationZ":-103},
+            "UpperArmL": {"rotationX":26,"rotationY":4,"rotationZ":-106},
+            "LowerArmR": {"rotationX":-24,"rotationY":0,"rotationZ":-40},
+            "LowerArmL": {"rotationX":24,"rotationY":0,"rotationZ":-35}
+          }
+        }
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:entities/humanoid/player.json",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "gabrace",
+      "animation": "gabrace",
+      "blendMode": "Average",
+      "weight": 0.001,
+      "elementWeight": {
+        "UpperArmR": 300,
+        "LowerArmR": 300
+      },
+      "easeInSpeed": 14,
+      "easeOutSpeed": 16
+    }
+  },
+  {
+    "op": "add",
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "path": "/animations/-",
+    "value": {
+      "name": "gabrace",
+      "code": "gabrace",
+      "quantityframes": 38,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Repeat",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "UpperArmR": {"rotationX":64,"rotationY":0,"rotationZ":-39,"offsetX":0,"offsetY":-3.8,"offsetZ":0.15},
+            "LowerArmR": {"rotationX":179,"rotationY":0,"rotationZ":-36,"offsetX":-2.3,"offsetY":-0.35,"offsetZ":0.9}
+          }
+        },
+        {
+          "frame": 19,
+          "elements": {
+            "UpperArmR": {"rotationX":64,"rotationY":0,"rotationZ":-39,"offsetX":0,"offsetY":-3.8,"offsetZ":0.15},
+            "LowerArmR": {"rotationX":179,"rotationY":0,"rotationZ":-36,"offsetX":-2.3,"offsetY":-0.35,"offsetZ":0.9}
+          }
+        }
+      ]
+    }
+  }
+]

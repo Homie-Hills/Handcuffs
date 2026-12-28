@@ -1,0 +1,12 @@
+{
+  "type": "code",
+  "modid": "gahandcuffs",
+  "name": "GawdAwful's Handcuffs",
+  "description": "Surrender, bind with rope, shoulder a captive and transport them on a pillion.",
+  "authors": ["GawdAwful"],
+  "version": "0.1.5",
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": true,
+  "dependencies": { "game": "1.22.8", "survival": "1.22.8" }
+}
